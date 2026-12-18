@@ -1,1 +1,1 @@
-Collaboration requires clear communication and well-defined responsibilities.
+Collaboration requires clear communication, well-defined responsibilities, continuous feedback, and shared understanding.
